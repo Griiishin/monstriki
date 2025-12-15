@@ -186,6 +186,8 @@ nav {
 .video-section { background: linear-gradient(180deg, #ffffff 0%, #f5f7fb 100%); padding: 40px 0; }
 .video-wrapper { position: relative; max-width: 980px; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 20px 40px rgba(16,24,40,0.06); }
 .video-wrapper video { width: 100%; height: auto; display: block; }
+/* crop 10px from top and bottom */
+.video-wrapper video { -webkit-clip-path: inset(10px 0 10px 0); clip-path: inset(10px 0 10px 0); }
 .video-overlay { position: absolute; left: 0; right: 0; bottom: 24px; display: flex; justify-content: center; pointer-events: none; }
 .video-overlay .btn-primary { pointer-events: auto; opacity: 0.95; }
 

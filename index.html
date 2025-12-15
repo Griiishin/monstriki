@@ -259,19 +259,41 @@
             }
         });
 
-        // Video: unmute/play on button click if the browser blocked sound autoplay
+        // Video: allow toggling sound on/off (single click toggles mute state)
         const introVideo = document.getElementById('intro-video');
         const unmuteBtn = document.getElementById('unmute-btn');
         if (unmuteBtn && introVideo) {
-            unmuteBtn.addEventListener('click', async () => {
-                try {
-                    introVideo.muted = false;
-                    await introVideo.play();
-                    unmuteBtn.style.display = 'none';
-                } catch (err) {
-                    // If still blocked, inform the user (optional fallback)
-                    alert('Playback with sound is blocked by your browser. Please allow autoplay or press play manually.');
+            // Update button label based on state
+            function updateVideoButton() {
+                if (introVideo.muted) {
+                    // when muted, show CTA so user knows they can enable sound
+                    unmuteBtn.textContent = 'Where did the Monstriki come from? (Unmute)';
+                    unmuteBtn.setAttribute('aria-pressed', 'false');
+                } else {
+                    unmuteBtn.textContent = 'Mute';
+                    unmuteBtn.setAttribute('aria-pressed', 'true');
                 }
+            }
+
+            // Initial label
+            updateVideoButton();
+
+            unmuteBtn.addEventListener('click', async () => {
+                if (introVideo.muted) {
+                    // Try to unmute and play (user gesture)
+                    introVideo.muted = false;
+                    try {
+                        await introVideo.play();
+                    } catch (err) {
+                        // If playback with sound is blocked, revert and inform
+                        introVideo.muted = true;
+                        alert('Playback with sound is blocked by your browser. Please allow sound or try again.');
+                    }
+                } else {
+                    // Mute on click
+                    introVideo.muted = true;
+                }
+                updateVideoButton();
             });
         }
     });
