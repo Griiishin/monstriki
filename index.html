@@ -226,6 +226,24 @@
 
         // Показать первый слайд при инициализации
         showSlide(0);
+
+        // Поддержка свайпа на мобильных: определяем начало и конец касания
+        let touchStartX = 0;
+        let touchEndX = 0;
+        const threshold = 50; // px
+
+        sliderImgElement.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        sliderImgElement.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            const diff = touchEndX - touchStartX;
+            if (Math.abs(diff) > threshold) {
+                if (diff < 0) changeSlide(1); // свайп влево — следующий
+                else changeSlide(-1); // свайп вправо — предыдущий
+            }
+        });
     });
     </script>
 

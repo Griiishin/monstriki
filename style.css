@@ -209,6 +209,16 @@ nav {
     position: relative; /* Чтобы кнопки позиционировались относительно контейнера */
 }
 
+/* Стили для изображения слайдера */
+#stigma-slider-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
 .slider-btn {
     position: absolute;
     top: 50%;
@@ -227,6 +237,8 @@ nav {
 .slider-btn:hover { background: white; color: var(--accent); }
 .prev-btn { left: 10px; }
 .next-btn { right: 10px; }
+
+.slider-btn { z-index: 20; }
 
 
 .text-col h3 { font-size: 2rem; margin-bottom: 15px; font-weight: 800; }
@@ -350,6 +362,8 @@ footer {
     .cta-group { justify-content: center; }
     .footer-content { flex-direction: column; gap: 20px; text-align: center; }
     .slider-btn { padding: 5px 10px; font-size: 1.5rem;}
-    .prev-btn { left: -10px; }
-    .next-btn { right: -10px; }
+    .prev-btn { left: 6px; }
+    .next-btn { right: 6px; }
+    #stigma-slider-img { max-height: 320px; border-radius: 12px; }
+    .slider-container { touch-action: pan-y; } /* allow horizontal swipe */
 }
