@@ -182,6 +182,22 @@ nav {
     margin: 0 auto;
 }
 
+/* Video section styles */
+.video-section { background: linear-gradient(180deg, #ffffff 0%, #f5f7fb 100%); padding: 40px 0; }
+.video-wrapper { position: relative; max-width: 980px; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 20px 40px rgba(16,24,40,0.06); }
+.video-wrapper video { width: 100%; height: auto; display: block; }
+.video-overlay { position: absolute; left: 0; right: 0; bottom: 24px; display: flex; justify-content: center; pointer-events: none; }
+.video-overlay .btn-primary { pointer-events: auto; opacity: 0.95; }
+
+/* Small variant for the video CTA to fit nicely */
+.btn-primary { padding: 12px 22px; border-radius: 12px; }
+
+@media (max-width: 768px) {
+    .video-section { padding: 24px 0; }
+    .video-overlay { bottom: 14px; }
+    .video-wrapper { border-radius: 12px; }
+}
+
 .story-text {
     font-size: 1.3rem;
     margin-bottom: 20px;

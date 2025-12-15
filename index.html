@@ -43,6 +43,20 @@
         </div>
     </header>
 
+    <section class="video-section">
+        <div class="container">
+            <div class="video-wrapper">
+                <video id="intro-video" autoplay muted loop playsinline poster="images/loading_screen.png">
+                    <source src="images/monstriki_video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-overlay">
+                    <button id="unmute-btn" class="btn-primary" aria-label="Play with sound">Where did the Monstriki come from?</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="about" class="section-light">
         <div class="container">
             <div class="intro-box">
@@ -244,6 +258,22 @@
                 else changeSlide(-1); // свайп вправо — предыдущий
             }
         });
+
+        // Video: unmute/play on button click if the browser blocked sound autoplay
+        const introVideo = document.getElementById('intro-video');
+        const unmuteBtn = document.getElementById('unmute-btn');
+        if (unmuteBtn && introVideo) {
+            unmuteBtn.addEventListener('click', async () => {
+                try {
+                    introVideo.muted = false;
+                    await introVideo.play();
+                    unmuteBtn.style.display = 'none';
+                } catch (err) {
+                    // If still blocked, inform the user (optional fallback)
+                    alert('Playback with sound is blocked by your browser. Please allow autoplay or press play manually.');
+                }
+            });
+        }
     });
     </script>
 
