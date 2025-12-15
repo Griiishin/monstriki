@@ -1,97 +1,233 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Monstriki — Пойми свои эмоции</title>
+    <title>Monstriki — Gamified Mental Health</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header>
-        <div class="container">
-            <div class="logo">👾 Monstriki</div>
-            <nav>
-                <a href="#map">Карта</a>
-                <a href="#talk">Разговор</a>
-                <a href="#cave">Пещера Стигмы</a>
-            </nav>
+    <nav>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo-link">
+                <img src="images/logo.png" alt="Monstriki Logo" class="logo-img">
+                <span class="logo-text">Monstriki</span>
+            </a>
+            
+            <ul class="menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#science">Education</a></li>
+                <li><a href="#heart">Heart-to-Heart</a></li>
+                <li><a href="https://github.com/Griiishin/monstriki" target="_blank">GitHub</a></li>
+                <li><a href="mailto:aglearnpsy@gmail.com" class="btn-nav">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Your Feelings Are Real.<br>Meet The <span class="highlight">Monstriki</span>.</h1>
+                <p>An interactive journey where you master the language of emotions. Collect characters, learn their stories, and level up your mental well-being.</p>
+                <div class="cta-group">
+                    <a href="#journey" class="btn-primary">Start The Quest</a>
+                    <a href="#science" class="btn-secondary">View Research</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/loading_screen.png" alt="Cute Monsters Group">
+            </div>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="text-block">
-                <h1>Monstriki</h1>
-                <p class="subtitle">Твой карманный гид по эмоциям</p>
-                <p>Преврати работу над ментальным здоровьем в увлекательную игру. Собирай монстриков, изучай их привычки и находи гармонию с собой.</p>
-                <a href="#map" class="btn-main">Начать игру</a>
-            </div>
-            <div class="image-block">
-                <img src="monstriki.jpg" alt="Монстрики" class="floating-img">
-            </div>
-        </div>
-    </section>
-
-    <section id="map" class="feature-section bg-light">
+    <section id="about" class="section-light">
         <div class="container">
-            <h2>Путь Героя</h2>
-            <div class="feature-grid">
-                <div class="image-wrapper">
-                    <img src="images/map-level.jpg" alt="Карта уровней" onerror="this.src='monstriki.jpg'">
-                </div>
-                <div class="text-wrapper">
-                    <h3>Карта твоих состояний</h3>
-                    <p>Двигайся от уровня к уровню, как в Duolingo, только вместо языков ты учишь язык собственных чувств.</p>
-                    <ul class="feature-list">
-                        <li>🗺 <strong>Развилки выбора:</strong> Техники заземления или работа с мыслями? Выбирай свой путь.</li>
-                        <li>⚡️ <strong>Управление гневом:</strong> Специальные челленджи для сильных эмоций.</li>
-                    </ul>
-                </div>
+            <div class="intro-box">
+                <h2>They Live Among Us</h2>
+                <p class="story-text">
+                    Monsters of feelings live right here, with us. But in our busy lives, we often ignore them. 
+                    They are small, and usually, they are too afraid to ask for help because they fear being misunderstood.
+                </p>
+                <p class="story-text">
+                    Today, the monsters have come out. Perhaps here, you will find <strong>your</strong> monster. 
+                    They just want to be heard, validated, and supported.
+                </p>
             </div>
         </div>
     </section>
 
-    <section id="talk" class="feature-section bg-blue">
-        <div class="container reverse">
-            <div class="image-wrapper">
-                 <img src="images/talk-mode.jpg" alt="Диалог" onerror="this.src='monstriki.jpg'">
+    <section id="journey" class="section-white">
+        <div class="container split-layout">
+            <div class="image-col">
+                <img src="images/map.png" alt="Psychological Map Journey">
             </div>
-            <div class="text-wrapper">
-                <h3>Heart-to-Heart Talk</h3>
-                <p>Иногда нужен просто честный разговор. Наш ИИ-монстрик умеет слушать и поддерживать.</p>
+            <div class="text-col">
+                <span class="tag">Gamification</span>
+                <h3>Your Path to Awareness</h3>
+                <p>Embark on a progressive adventure through the landscape of your mind.</p>
                 <ul class="feature-list">
-                    <li>🧪 <strong>Режим "Наука":</strong> Почему мне грустно? Монстрик объяснит всё с точки зрения нейробиологии.</li>
-                    <li>❤️ <strong>Режим "Тепло":</strong> Скажи ему доброе слово, и он расцветет. Учись поддержке через диалог.</li>
+                    <li>🗺 <strong>Branched Storylines:</strong> Choose your path — "Anger Management", "Grounding", or "Self-Compassion".</li>
+                    <li>🌱 <strong>Skill Progression:</strong> Master simple breathing exercises before unlocking advanced Cognitive Behavioral techniques.</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <section id="cave" class="feature-section bg-dark">
+    <section id="science" class="section-light">
+        <div class="container split-layout reverse">
+            <div class="image-col">
+                <img src="images/education.png" alt="Timeline of mental health">
+            </div>
+            <div class="text-col">
+                <span class="tag">Education</span>
+                <h3>Understanding Our Journey</h3>
+                <p>Mental health isn't magic; it's science. We visualize how genetics, upbringing, and school years shape who we are.</p>
+                <p>Our friendly guide explains neurobiology and psychology simply, helping you understand <em>why</em> you feel this way.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="heart" class="section-blue">
         <div class="container">
-            <h2>Пещера Предрассудков</h2>
-            <div class="feature-grid">
-                <div class="text-wrapper">
-                    <h3>Победи Теневого Монстра</h3>
-                    <p>В этой пещере живут стереотипы: "Ты просто ленишься", "Это всё выдумки".</p>
-                    <p>Твоя задача — использовать научные аргументы и эмпатию, чтобы переубедить Теневого Монстра и развеять стигму.</p>
-                    <a href="#" class="btn-main" style="background-color: #6c5ce7;">Вступить в диалог</a>
-                </div>
-                <div class="image-wrapper">
-                     <img src="images/cave-stigma.jpg" alt="Пещера" onerror="this.src='monstriki.jpg'">
+            <div class="center-header">
+                <h2>Heart-to-Heart Talk</h2>
+                <p>An AI-powered safe space to vent, learn, and connect.</p>
+            </div>
+            <div class="showcase-card">
+                <img src="images/heart_to_heart_talk.png" alt="Talking to the monster" class="feature-img">
+                <div class="card-content">
+                    <div class="mode">
+                        <h4>🧠 Learn Mode</h4>
+                        <p>Get science-backed facts about your condition.</p>
+                    </div>
+                    <div class="mode">
+                        <h4>❤️ Connect Mode</h4>
+                        <p>Receive warm validation. "I hear you, and it's okay to feel this way."</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer>
+    <section id="features" class="section-white">
+        <div class="container split-layout">
+            <div class="image-col">
+                <img src="images/empathy_quest_talk.png" alt="Empathy Quest Interaction">
+            </div>
+            <div class="text-col">
+                <span class="tag">Social Skills</span>
+                <h3>The Empathy Quest</h3>
+                <p>Learn to support others to support yourself. Meet sad or anxious characters in the forest.</p>
+                <ul class="feature-list">
+                    <li>👂 <strong>Active Listening:</strong> Choose the right words to comfort them.</li>
+                    <li>🤝 <strong>Theory of Mind:</strong> Develop the ability to understand others' mental states.</li>
+                    <li>✨ <strong>Inner Voice:</strong> By practicing kindness to monsters, you learn kindness to yourself.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-dark">
+        <div class="container split-layout reverse">
+            <div class="image-col slider-container">
+                <img src="images/destigma_talk1.png" id="stigma-slider-img" alt="Stigma Dialogue Scene">
+                <button class="slider-btn prev-btn" onclick="changeSlide(-1)">❮</button>
+                <button class="slider-btn next-btn" onclick="changeSlide(1)">❯</button>
+            </div>
+            
+            <div class="text-col">
+                <span class="tag tag-alert">Stigma Busting</span>
+                <h3>The Cave of Prejudice</h3>
+                <p>Face the "Shadow Monster" who spreads myths and stigma. Your weapon? Scientific facts and logic.</p>
+                <p>Counter arguments like "It's all in your head" with biological evidence, changing the Shadow's mind and clearing the path for healing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="community" class="section-gradient">
         <div class="container">
-            <p>Проект <strong>Monstriki</strong> для презентации концепции.</p>
-            <p>© 2025 Все права на монстриков защищены.</p>
+            <h2>Building a Future Together</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>🏫 For Schools</h3>
+                    <p>Aligned with SEL & WHO standards. A tool for school psychologists to run group interventions and prevent burnout.</p>
+                </div>
+                <div class="card">
+                    <h3>🔬 Research</h3>
+                    <p>We aim to conduct RCT (Randomized Controlled Trials) to prove improvements in emotional regulation and reflection.</p>
+                </div>
+                <div class="card">
+                    <h3>🌍 Community</h3>
+                    <p>Offline events and group games. Creating a safe environment for students to connect.</p>
+                </div>
+            </div>
+            <div class="footer-note">
+                <p>Project Monstriki is Free. Supported by grants and partnerships.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="copyright">
+                <p>&copy; 2025 Monstriki Concept.</p>
+                <p class="creator">Created by <strong>Aleksandr Grishin</strong></p>
+            </div>
+            <div class="links">
+                <a href="https://github.com/Griiishin/monstriki" target="_blank">GitHub</a>
+                <a href="mailto:aglearnpsy@gmail.com" class="btn-small-contact">Email Us</a>
+            </div>
         </div>
     </footer>
+
+    <script>
+    // Инициализация слайдера при загрузке DOM
+    document.addEventListener('DOMContentLoaded', () => {
+        const sliderImages = [
+            'images/destigma_talk1.png',
+            'images/destigma_talk2.png',
+            'images/destigma_talk3.png',
+            'images/destigma_talk_4.png'
+        ];
+
+        let currentSlideIndex = 0;
+        const sliderImgElement = document.getElementById('stigma-slider-img');
+
+        function showSlide(index) {
+            if (index >= sliderImages.length) {
+                currentSlideIndex = 0;
+            } else if (index < 0) {
+                currentSlideIndex = sliderImages.length - 1;
+            } else {
+                currentSlideIndex = index;
+            }
+            sliderImgElement.src = sliderImages[currentSlideIndex];
+        }
+
+        function changeSlide(step) {
+            showSlide(currentSlideIndex + step);
+            resetTimer();
+        }
+
+        // Запуск автопереключения
+        let slideTimer = setInterval(() => changeSlide(1), 3000);
+
+        function resetTimer() {
+            clearInterval(slideTimer);
+            slideTimer = setInterval(() => changeSlide(1), 3000);
+        }
+
+        // Кнопки управления
+        document.querySelector('.prev-btn').addEventListener('click', () => changeSlide(-1));
+        document.querySelector('.next-btn').addEventListener('click', () => changeSlide(1));
+
+        // Показать первый слайд при инициализации
+        showSlide(0);
+    });
+    </script>
 
 </body>
 </html>
