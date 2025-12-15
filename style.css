@@ -1,0 +1,192 @@
+/* Общие настройки */
+:root {
+    --primary-blue: #58CCED; /* Цвет как у Duolingo птицы примерно */
+    --primary-green: #78C800;
+    --primary-purple: #CE82FF;
+    --text-dark: #3c3c3c;
+    --text-light: #777;
+    --bg-light: #f7f9fb;
+    --bg-blue: #e5f6fd;
+    --bg-dark: #2b2b40;
+    --radius: 20px;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+h1 { font-size: 3rem; color: var(--text-dark); }
+h2 { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; color: var(--primary-purple); }
+h3 { font-size: 1.8rem; color: var(--primary-blue); }
+
+a { text-decoration: none; }
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Кнопки */
+.btn-main {
+    display: inline-block;
+    background-color: var(--primary-green);
+    color: white;
+    padding: 15px 30px;
+    border-radius: var(--radius);
+    font-weight: 800;
+    text-transform: uppercase;
+    box-shadow: 0 5px 0 #58a700; /* Эффект нажатия 3D */
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.btn-main:active {
+    transform: translateY(5px);
+    box-shadow: none;
+}
+
+.btn-small {
+    background-color: white;
+    color: var(--primary-blue);
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    border: 2px solid var(--bg-blue);
+}
+
+/* Шапка */
+header {
+    padding: 20px 0;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--primary-blue);
+}
+
+nav a {
+    margin-left: 20px;
+    color: var(--text-light);
+    font-weight: 700;
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 0;
+    background: radial-gradient(circle at center, #ffffff 0%, #eef7ff 100%);
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.text-block { flex: 1; }
+.image-block { flex: 1; text-align: center; }
+
+.floating-img {
+    max-width: 100%;
+    border-radius: var(--radius);
+    animation: float 6s ease-in-out infinite;
+    box-shadow: 0 20px 40px rgba(88, 204, 237, 0.2);
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Секции с контентом */
+.feature-section {
+    padding: 80px 0;
+}
+
+.bg-light { background-color: var(--bg-light); }
+.bg-blue { background-color: var(--bg-blue); }
+.bg-dark { background-color: var(--bg-dark); color: white; }
+.bg-dark h2, .bg-dark h3, .bg-dark p { color: white; }
+
+.feature-grid {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.image-wrapper img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 5px solid white;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-list li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.tags span {
+    display: inline-block;
+    background: rgba(255,255,255,0.5);
+    padding: 5px 15px;
+    border-radius: 50px;
+    margin-right: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.8rem; }
+    
+    .hero-content, .feature-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .reverse { flex-direction: column; }
+    
+    .feature-grid { gap: 30px; }
+    
+    nav { display: none; } /* Для простоты скрываем меню на моб */
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    color: var(--text-light);
+}
